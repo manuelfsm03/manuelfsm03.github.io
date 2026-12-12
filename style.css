@@ -1079,3 +1079,44 @@ main p sup.fn a { background: none; color: var(--link); padding: 0 1px; }
 .pub-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; font-family: 'IBM Plex Mono', monospace; font-size: .8rem; }
 .pub-links .muted { font-size: .8rem; }
 .pub-role { margin: 2px 0 0; font-size: .88rem; }
+
+/* ---------- La Pizarra (2026 brand): dark board, orange accent ---------- */
+.panel.pz { background: #0E0D0B; border-bottom-color: #000; flex-direction: column; justify-content: center;
+  background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 22px 22px; }
+.pz-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pz-lines path { fill: none; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.pz-lines .l1 { stroke: #E8892F; opacity: .85; }
+.pz-lines .l2 { stroke: #6B6660; opacity: .6; }
+.pz-ui { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
+.pz-kicker { font-family: 'STIX Two Text', serif; font-style: italic; font-size: .72rem; color: #A39C92; }
+.pz-word { display: inline-flex; align-items: flex-end; gap: 8px; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 2.05rem; letter-spacing: -.045em; line-height: 1; color: #F3EFE8; }
+.pz-dot { width: .2em; height: .2em; margin-left: .02em; margin-bottom: .1em; border-radius: 50%; background: #E8892F; display: inline-block; }
+.pz-easel { width: 26px; height: 26px; margin-bottom: 2px; fill: none; stroke: #F3EFE8; stroke-width: 1.4; stroke-linecap: round; }
+.pz-easel rect { fill: #3A2A1E; }
+.pz-easel .chalk { stroke: #E8892F; }
+.pz-tag { font-family: 'STIX Two Text', serif; font-size: .82rem; color: #D9D2C6; margin-top: 2px; }
+.pz-chips { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; justify-content: center; }
+.pz-chips > span { font-family: 'IBM Plex Mono', monospace; font-size: .6rem; letter-spacing: .06em; text-transform: uppercase; color: #E8C9A6; border: 1px solid rgba(232,137,47,.45); background: rgba(232,137,47,.07); padding: 3px 7px; border-radius: 2px; }
+.pub-thumb.panel.pz .pz-word { font-size: 1.55rem; }
+.pub-thumb.panel.pz .pz-chips { display: none; }
+
+/* ---------- Hero stats strip (home) ---------- */
+.hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 26px 0 0; border-top: 1px solid rgba(247,246,242,.22); }
+.hero-stats > div { padding: 12px 14px 4px 0; }
+.hero-stats > div + div { padding-left: 14px; border-left: 1px solid rgba(247,246,242,.14); }
+.hero-stats dt { font-family: 'STIX Two Text', serif; font-size: 1.65rem; line-height: 1.1; color: var(--gold-light); }
+.hero-stats dd { margin: 4px 0 0; font-family: 'IBM Plex Mono', monospace; font-size: .64rem; letter-spacing: .04em; text-transform: uppercase; color: rgba(247,246,242,.72); line-height: 1.35; }
+@media (max-width: 560px) {
+  .hero-stats { grid-template-columns: repeat(2, 1fr); }
+  .hero-stats > div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .hero-stats > div:nth-child(n+3) { border-top: 1px solid rgba(247,246,242,.14); }
+}
+
+/* ---------- Activity tags (home, beyond work) ---------- */
+.tag-row { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 1.4em 0 0; }
+.tag-row li { font-family: 'IBM Plex Mono', monospace; font-size: .72rem; color: var(--ink); background: var(--paper2, #EFEDE6); border: 1px solid var(--rule, #DDD9CE); border-left: 3px solid var(--accent); padding: 5px 10px; border-radius: 2px; }
+.pz-name { white-space: nowrap; }
+.pub-thumb.panel.pz .pz-word { font-size: 1.35rem; }
+.pub-thumb.panel.pz .pz-easel { width: 20px; height: 20px; }
+.pub-thumb.panel.pz .pz-tag { font-size: .7rem; max-width: 170px; }
