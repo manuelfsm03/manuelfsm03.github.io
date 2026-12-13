@@ -1126,3 +1126,14 @@ main p sup.fn a { background: none; color: var(--link); padding: 0 1px; }
 .pill { border-color: var(--rule-strong); box-shadow: 0 1px 2px rgba(27, 34, 42, .06); }
 .node { box-shadow: 0 1px 2px rgba(27, 34, 42, .08); }
 .tag-row li { background: var(--card); border-color: var(--rule-strong); box-shadow: 0 1px 2px rgba(27, 34, 42, .06); }
+
+/* ---------- "Cómo mentir con datos" thumb: a truncated-axis bar chart ---------- */
+.lie-chart { width: 100%; max-width: 210px; height: auto; }
+.lie-chart .lc-ax { stroke: var(--ink); stroke-width: 1; }
+.lie-chart .lc-a { fill: #B8A272; }
+.lie-chart .lc-b { fill: var(--accent); }
+.lie-chart text { font-family: 'IBM Plex Mono', monospace; fill: var(--ink); }
+.lie-chart .lc-t { font-size: 8px; }
+.lie-chart .lc-y { font-size: 7px; text-anchor: end; fill: #B0302A; font-weight: 600; }
+.lie-chart .lc-x { font-size: 7px; text-anchor: middle; }
+.lie-chart .lc-n { font-size: 9px; text-anchor: middle; font-weight: 600; }
